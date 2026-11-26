@@ -15,3 +15,7 @@ int MajorityElement( vector <int> v){
     }
     return -1;
 }
+int main(){
+    vector<int> arr = {1,2,23,2,2,2,2,2};
+    printf("the majority elemnt is %d", MajorityElement(arr));
+}
