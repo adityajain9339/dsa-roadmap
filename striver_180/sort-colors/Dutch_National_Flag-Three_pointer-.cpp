@@ -28,6 +28,8 @@ void SortColour(int arr[], int size)
         }
     }
 }
+// time complecity--> O(n)
+// space complexcity ---> O(1)
 
 int main()
 {

@@ -50,3 +50,5 @@ int main()
     }
     printf("\n");
 }
+// time complexity---->O(2n);----> one n is from the count the Zero one and two ---> and another n is comming from Actully update the origimal array that's whay it take the O(2n)
+// space complexity----> O(1);

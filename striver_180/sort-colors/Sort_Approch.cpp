@@ -18,3 +18,8 @@ int main()
 
     return 0;
 }
+//this will take the nlogn as a time complexity
+// time complexity---> o(nlog n);--->if the Sort algo is using the Merge Sort 
+//space complexity---> O(n);---> if the Sort algo is using the Merge Sort ..
+
+

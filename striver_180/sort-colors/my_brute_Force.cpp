@@ -40,3 +40,5 @@ int main()
         printf("%d ", arr[i]);
     }
 }
+// time complexity---->O(n^3);
+// space complexity----> O(1);
